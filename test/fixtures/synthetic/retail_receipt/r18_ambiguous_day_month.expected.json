@@ -1,0 +1,12 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "amount_paisa": 50000,
+ "local_date": "2026-04-03",
+ "direction": "out",
+ "must_have_reasons": [
+  "ambiguous_date"
+ ],
+ "currency": "NPR"
+}

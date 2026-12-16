@@ -1,0 +1,13 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 20000,
+ "local_date": "2026-12-08",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMOU2",
+ "counterparty_name": "Nepal Telecom",
+ "category_key": "phone_internet",
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR"
+}

@@ -1,0 +1,14 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 150000,
+ "local_date": "2026-12-08",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMO17",
+ "must_have_reasons": [
+  "ocr_digit_fix"
+ ],
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

@@ -1,0 +1,12 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (OCR read a zero as the letter O)
+BIG MART DEMO STORE
+PAN : 200300400
+TAX INVOICE
+Bill No : BM-1021
+Date : 2026-12-10 01:05 PM
+Shampoo  650.00
+Soap Pack  416.37
+Sub Total  1,066.37
+VAT 13%  138.63
+Grand Total Rs 1,2O5.00

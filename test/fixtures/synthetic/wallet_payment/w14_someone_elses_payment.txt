@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (neither side is the owner)
+TRANSFER RECEIPT
+Transaction Id QMDEMONOTMINE01
+Transaction Date Monday December 7, 2026 04:20 PM
+From Ram Sample Thapa(9845000111)
+To Hari Sample Magar(9812300045)
+Amount Rs 1500.0
+Transaction Type Transfer
+Transaction State Completed

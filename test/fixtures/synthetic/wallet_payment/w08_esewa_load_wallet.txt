@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 7 (Load to Wallet from a bank app)
+Payment Receipt
+Transaction Date 29-Nov-2026,08:25 PM
+Transaction ID V5DEMO88B
+Feature Name Load to Wallet
+Product Name eSewa
+Transaction Account ##4421
+Wallet ID 9801234567
+Transaction Amount 5,000.00
+Total Amount 5,000.00
+Transaction Type Debit
+Status Success
+Remarks

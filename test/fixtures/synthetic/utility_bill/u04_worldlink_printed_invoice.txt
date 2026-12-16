@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 21 (WorldLink tax invoice, a bill with no proof of payment)
+WorldLink Communications Ltd. DEMO COPY
+TAX INVOICE
+Invoice No.: 647191
+Date: 01-DEC-26 07:56:59
+Username: demo_user01
+Subscriber's Name: DEMO SUBSCRIBER
+Internet 100Mbps/1mth  4,500.00
+Total 4,500.00
+VAT 13%  585.00
+Total Amount 5,085.00
+In Words : Five Thousand Eighty-five Only
+COPY OF ORIGINAL 1

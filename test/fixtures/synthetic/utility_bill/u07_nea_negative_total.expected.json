@@ -1,0 +1,14 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 12500,
+ "local_date": "2026-11-21",
+ "direction": "out",
+ "txn_ref": "NEADEMO0002",
+ "must_have_reasons": [
+  "negative_total"
+ ],
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR",
+ "is_refund": true
+}

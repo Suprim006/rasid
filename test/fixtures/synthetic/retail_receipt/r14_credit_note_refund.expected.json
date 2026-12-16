@@ -1,0 +1,14 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "amount_paisa": 56500,
+ "local_date": "2026-12-12",
+ "direction": "out",
+ "category_key": "groceries",
+ "is_refund": true,
+ "currency": "NPR",
+ "must_have_reasons": [
+  "refund"
+ ]
+}

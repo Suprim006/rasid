@@ -1,0 +1,5 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (two amounts, no keyword; the larger is not the bill)
+Ram Sample Tailor
+Stitching  Rs 450/-
+Advance  Rs 200/-

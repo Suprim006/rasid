@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (R1-07: a dropped digit makes the total smaller than one item; the true total is 5,000.00)
+BHAT-BHATENI SUPERMARKET
+Demo Outlet, Kathmandu
+PAN : 100200300
+TAX INVOICE
+Bill No : 000900
+Date : 2026-12-08 05:10 PM
+Rice 25kg  5,000.00
+Total  500.00

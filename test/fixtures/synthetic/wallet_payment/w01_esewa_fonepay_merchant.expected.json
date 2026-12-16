@@ -1,0 +1,14 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 100000,
+ "local_date": "2026-12-10",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMO1",
+ "counterparty_name": "Demo Cafe Pokhara",
+ "category_key": "dining",
+ "is_refund": false,
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

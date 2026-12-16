@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (discount printed as a negative in brackets)
+BIG MART DEMO STORE
+PAN : 200300400
+TAX INVOICE
+Bill No : BM-1999
+Date : 2026-12-11 04:45 PM
+Jacket  1,500.00
+Sub Total  1,500.00
+Discount  (200.00)
+Taxable Amount  1,300.00
+VAT 13%  169.00
+Grand Total  1,469.00

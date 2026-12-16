@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (R1-06: the total row says Rounded)
+BHAT-BHATENI SUPERMARKET
+Demo Outlet, Kathmandu
+PAN : 100200300
+TAX INVOICE
+Bill No : 000901
+Date : 2026-12-07 05:10 PM
+Rice 10kg  1,200.00
+Milk 2L  800.00
+Sub Total  2,000.00
+VAT 13%  260.00
+Grand Total (Rounded)  2,260.00
+Loyalty points balance  45,000.00

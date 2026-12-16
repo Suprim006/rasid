@@ -1,0 +1,11 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (shop name split over two rows)
+SALES
+BERRY DEMO
+PAN : 300400500
+TAX INVOICE
+Bill No : 4410
+Date : 2026-12-07 01:10 PM
+Sub Total  400.00
+VAT 13%  52.00
+Grand Total  452.00

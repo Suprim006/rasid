@@ -1,0 +1,14 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 120000,
+ "local_date": "2026-12-03",
+ "direction": "in",
+ "payment_status": "success",
+ "txn_ref": "V5DEMOBK06",
+ "must_have_reasons": [
+  "weak_owner_match"
+ ],
+ "parser_id": "bank",
+ "source_type": "bank_transfer",
+ "currency": "NPR"
+}

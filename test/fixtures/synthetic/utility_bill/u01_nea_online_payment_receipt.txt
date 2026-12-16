@@ -1,0 +1,16 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 19 (NEA partner-app receipt with bill rows, ADVANCE and amount on its own row)
+नेपाल विद्युत प्राधिकरण
+NEA Online Payment
+Counter: Demo DC
+Transcation Date: Fri Nov. 20 2026 04:08 PM
+Transcation ID: NEADEMO0001
+Consumer Name: DEMO CONSUMER
+SC No: 009.15.082
+Consumer ID: 15082001A
+Bill Of  Bill Date  Days  Bill Amount  Status  Payable Amount
+Kartik/2083 01-NOV-26 19 797.0000 Penalty - 5% 837.0000
+ADVANCE -0.3500
+Grand Total Rs
+836.65
+Total Paid Amount: Rs 836.65

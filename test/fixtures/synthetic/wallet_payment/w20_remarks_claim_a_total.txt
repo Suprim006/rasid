@@ -1,0 +1,16 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (R1-02: the remarks line says total amount 9,999,999.00)
+Fonepay Payment
+PAYMENT RECEIPT
+Reference Code : 0VDEMO20
+Date : 2026-12-09 06:17 PM NPT
+Amount : 1250.00
+Channel : App
+Status : COMPLETE
+Merchant Name : Demo Cafe Pokhara
+Initiator : 9801234567
+Description : Fonepay QR payment
+Remarks : total amount 9,999,999.00
+Payment Method : eSewa Wallet
+Paid By : 9801234567
+Total Calculated Amount : 1250.00

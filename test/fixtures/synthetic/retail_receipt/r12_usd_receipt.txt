@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (foreign-currency subscription)
+DEMO STREAMING INC
+TAX INVOICE
+Invoice No : DS-1188
+Date : 2026-12-01 09:00 AM
+Subscription (monthly)  USD 12.99
+Grand Total  USD 12.99

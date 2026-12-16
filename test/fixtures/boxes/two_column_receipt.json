@@ -1,0 +1,83 @@
+{
+ "comment": "SYNTHETIC - invented layout: item names and amounts arrive as separate blocks",
+ "lines": [
+  {
+   "text": "SYNTHETIC DEMO MART",
+   "l": 60,
+   "t": 40,
+   "r": 340,
+   "b": 70
+  },
+  {
+   "text": "Bill No 1234",
+   "l": 20,
+   "t": 76,
+   "r": 200,
+   "b": 96
+  },
+  {
+   "text": "Milk 1L",
+   "l": 20,
+   "t": 100,
+   "r": 200,
+   "b": 125
+  },
+  {
+   "text": "Rice 5kg",
+   "l": 20,
+   "t": 130,
+   "r": 200,
+   "b": 156
+  },
+  {
+   "text": "Soap",
+   "l": 20,
+   "t": 160,
+   "r": 200,
+   "b": 184
+  },
+  {
+   "text": "120.00",
+   "l": 300,
+   "t": 103,
+   "r": 380,
+   "b": 127
+  },
+  {
+   "text": "650.00",
+   "l": 300,
+   "t": 128,
+   "r": 380,
+   "b": 154
+  },
+  {
+   "text": "45.50",
+   "l": 300,
+   "t": 163,
+   "r": 380,
+   "b": 186
+  },
+  {
+   "text": "Grand Total",
+   "l": 20,
+   "t": 200,
+   "r": 200,
+   "b": 224
+  },
+  {
+   "text": "815.50",
+   "l": 300,
+   "t": 202,
+   "r": 380,
+   "b": 226
+  }
+ ],
+ "expected_rows": [
+  "SYNTHETIC DEMO MART",
+  "Bill No 1234",
+  "Milk 1L  120.00",
+  "Rice 5kg  650.00",
+  "Soap  45.50",
+  "Grand Total  815.50"
+ ]
+}

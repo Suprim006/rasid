@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (eSewa Send Money seen from the receiver)
+Send Money
+PAYMENT RECEIPT
+Reference Code : 0VDEMO10
+Date : 2026-12-04 03:00 PM NPT
+Amount : 3000.00
+Status : COMPLETE
+Receiver Name : Kamal Demo Shrestha
+Receiver Esewa Id : 9801234567
+Remarks : share back
+Initiator Name : Sita Invented Gurung
+Paid By : 9807654321

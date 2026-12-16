@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (Grand / Total split over two rows)
+BHAT-BHATENI SUPERMARKET
+Demo Outlet 3
+PAN : 100200300
+TAX INVOICE
+Bill No : 000731
+Date : 2026-12-07 05:30 PM
+Flour 10kg  806.19
+Pulses 1kg  300.00
+Sub Total  1,106.19
+VAT 13%  143.81
+Grand
+Total  1,250.00

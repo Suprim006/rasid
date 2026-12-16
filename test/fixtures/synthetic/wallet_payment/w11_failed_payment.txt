@@ -1,0 +1,12 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (failed screen; real wording unknown, research/01 F4)
+Send Money
+PAYMENT RECEIPT
+Reference Code : 0VDEMO11
+Date : 2026-12-05 10:00 AM NPT
+Amount : 700.00
+Status : FAILED
+Receiver Name : Sita Invented Gurung
+Receiver Esewa Id : 9807654321
+Initiator Name : Kamal Demo Shrestha
+Paid By : 9801234567

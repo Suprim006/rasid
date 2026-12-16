@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (connectIPS style, debit worked but credit failed)
+Payment Transaction Details
+Transaction Id: 123450001
+Debit Status: SUCCESS Credit Status FAILED
+Transaction Amount: NPR 3,000.00 Charge Amount: NPR 5.00
+Transaction Date: 05-Dec-2026 11:00 AM
+Bank Name: 1801-Demo Bank Limited
+Account No.: 0123###4421
+Account Name.: Kamal Demo Shrestha
+Bank Name: 2002-Sample Bank Limited
+Account No.: 9876###0044
+Account Name.: Binod Sample Landlord

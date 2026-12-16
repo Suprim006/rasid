@@ -1,0 +1,5 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (OCR returned only noise, no amount)
+~~ ..
+ll
+thanks

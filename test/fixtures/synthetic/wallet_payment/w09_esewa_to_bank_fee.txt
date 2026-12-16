@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 6 (eSewa to bank with a service charge)
+eSewa to Demo Bank
+PAYMENT RECEIPT
+Reference Code : 0VDEMO9
+Date : 2026-12-03 08:00 PM NPT
+Amount : 1,000.00
+Service Charge : 10.0
+Total Amount : 1,010.00
+Status : COMPLETE
+Destination Bank Name : DEMO BANK LTD.
+Account Holder Name : Ram Sample Thapa
+Sender Name : Kamal Demo Shrestha
+Sender Esewa Id : 9801234567

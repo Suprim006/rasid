@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (ride receipt, 5% VAT, research/01 section C)
+PATHAO RIDE DEMO
+PAN : 600700800
+TAX INVOICE
+Invoice No : PR-20261202-77
+Date : 2026-12-02 07:40 PM
+Taxable Amount  400.00
+VAT 5%  20.00
+Total  420.00

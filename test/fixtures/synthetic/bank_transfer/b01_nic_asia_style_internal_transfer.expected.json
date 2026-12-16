@@ -1,0 +1,14 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 10000000,
+ "local_date": "2026-03-15",
+ "direction": "out",
+ "txn_ref": "77123456",
+ "counterparty_name": "Hari Sample Magar",
+ "must_have_reasons": [
+  "missing_status"
+ ],
+ "parser_id": "bank",
+ "source_type": "bank_transfer",
+ "currency": "NPR"
+}

@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout
+BIG MART DEMO STORE
+Lalitpur, Nepal
+VAT No : 200300400
+TAX INVOICE
+Invoice No : BM-77120
+Date : 12/12/2026 03:10 PM
+Television 43in  1,32,743.36
+Sub Total  1,32,743.36
+VAT 13%  17,256.64
+Grand Total  1,50,000.00
+Cash  1,50,000.00

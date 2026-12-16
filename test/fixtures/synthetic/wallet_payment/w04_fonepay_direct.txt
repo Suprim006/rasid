@@ -1,0 +1,12 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 4 (bank FONEPAY DIRECT receipt)
+Reference Code 20260301
+Date/Time 06 Sep 2026,02:08 PM
+Service Name FONEPAY DIRECT
+From Account ##4421
+To Account 1801###0055
+Amount (NPR) 4,000.00
+Initiator 9801234567
+Remarks hardware
+Status SUCCESS
+Please Quote This Receipt No. For Any Queries in Future Related To This Transaction.

@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (comma in the wrong place)
+SALESBERRY
+PAN : 300400500
+TAX INVOICE
+Bill No : 9001
+Date : 2026-12-04 12:00 PM
+Grand Total  15,00,00.00

@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (Devanagari digits and BS date, research/01 section A)
+SALESBERRY
+Jawalakhel, Lalitpur
+PAN : 300400500
+कर बीजक
+बिल नं : ५५२१
+मिति : २०८३/०८/२८ १०:३० AM
+Chocolate Pack  ४५०.१९
+Tea 250g  ३००.००
+Biscuit  ३५६.००
+Sub Total  १,१०६.१९
+VAT 13%  १४३.८१
+जम्मा रू १,२५०.००

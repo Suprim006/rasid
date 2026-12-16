@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 12 (IME Pay e-mail alert, not an app screen)
+IME Pay Transaction Detail
+Dear User,
+You have sent Rs. 6050.00 to Binod .
+Your Control Number is 55123M
+Transaction ID 202604191927286747
+Timestamp 2026-04-19 07:27:28 PM

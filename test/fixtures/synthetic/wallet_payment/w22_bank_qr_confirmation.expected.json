@@ -1,0 +1,14 @@
+{
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "expect_status": "auto_accepted",
+ "amount_paisa": 24500,
+ "local_date": "2026-12-12",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "123456789",
+ "counterparty_name": "Demo Bakery House",
+ "category_key": "dining",
+ "currency": "NPR",
+ "is_refund": false
+}

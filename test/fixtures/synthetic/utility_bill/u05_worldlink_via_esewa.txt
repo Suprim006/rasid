@@ -1,0 +1,16 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 22 (WorldLink payment receipt issued by eSewa)
+eSewa
+PAYMENT RECEIPT
+WorldLink
+Reference Code : 0VDEMOU5
+Date : 2026-12-02 06:00 PM NPT
+Current Package : 120Mbps/3mths
+Service Name : WorldLink
+User Id : demo_user05
+Name : DEMO SUBSCRIBER
+Invoice Id : FY083/084-1752587
+Plan : 120Mbps/3mths [Rs. 3390]
+Amount : 3,390.00
+Status : COMPLETE
+Paid By : 9801234567

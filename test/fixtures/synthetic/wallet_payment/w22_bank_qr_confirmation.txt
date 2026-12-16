@@ -1,0 +1,17 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (bank-app QR payment confirmation: header sentence, label/value table with Payment Attribute, Amount In Words, Qr Merchant Name, Remarks)
+Transaction Success
+Dear Kamal, your payment of NPR 245.00 with
+charge 0.00 for ab12CDef34 from account
+012###421 is successful.
+Reference Code  123456789
+Date/Time  12 Dec 2026,06:40 PM
+Channel  Online
+Payment Attribute  1111222233334444/bakery/ab12CDef34/Demo Bakery House
+Service Name  Mobile convergent
+Amount (NPR)  245.00
+Amount In Words (NPR)  Two Hundred Forty Five Rupees Only
+Initiator  9801234567
+Qr Merchant Name  Demo Bakery House
+Remarks  khaja
+Status  SUCCESS

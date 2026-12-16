@@ -1,0 +1,11 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (status word outside the known list)
+Send Money
+PAYMENT RECEIPT
+Reference Code : 0VDEMO13
+Date : 2026-12-07 01:00 PM NPT
+Amount : 900.00
+Status : REVERSED
+Receiver Name : Sita Invented Gurung
+Initiator Name : Kamal Demo Shrestha
+Paid By : 9801234567

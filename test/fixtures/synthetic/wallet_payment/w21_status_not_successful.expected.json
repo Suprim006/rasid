@@ -1,0 +1,12 @@
+{
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "local_date": "2026-12-10",
+ "direction": "out",
+ "currency": "NPR",
+ "counterparty_name": "Demo Cafe Pokhara",
+ "expect_status": "failed_payment",
+ "amount_paisa": 100000,
+ "payment_status": "failed",
+ "txn_ref": "0VDEMO21"
+}

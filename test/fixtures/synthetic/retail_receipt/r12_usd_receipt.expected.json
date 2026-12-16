@@ -1,0 +1,12 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "amount_paisa": 1299,
+ "currency": "USD",
+ "local_date": "2026-12-01",
+ "direction": "out",
+ "must_have_reasons": [
+  "non_npr"
+ ]
+}

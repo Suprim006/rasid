@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (a person payment whose remark says ncell: must stay a wallet record)
+Send Money
+PAYMENT RECEIPT
+Reference Code : 0VDEMO19
+Date : 2026-12-12 08:00 PM NPT
+Amount : 300.00
+Status : COMPLETE
+Purpose : Personal Use
+Receiver Name : Hari Sample Magar
+Receiver Esewa Id : 9812300045
+Remarks : ncell recharge for you
+Initiator Name : Kamal Demo Shrestha
+Paid By : 9801234567

@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (same amount, same shop, 5 minutes after w01, different reference)
+Fonepay Payment
+PAYMENT RECEIPT
+Reference Code : 0VDEMO16
+Date : 2026-12-10 06:22 PM NPT
+Amount : 1000.00
+Status : COMPLETE
+Merchant Name : Demo Cafe Pokhara
+Paid By : 9801234567

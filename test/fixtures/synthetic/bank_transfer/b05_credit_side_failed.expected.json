@@ -1,0 +1,11 @@
+{
+ "expect_status": "failed_payment",
+ "amount_paisa": 300000,
+ "local_date": "2026-12-05",
+ "direction": "out",
+ "payment_status": "failed",
+ "txn_ref": "123450001",
+ "parser_id": "bank",
+ "source_type": "bank_transfer",
+ "currency": "NPR"
+}

@@ -1,0 +1,11 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 17 (NT Prepaid Topup issued by eSewa)
+NT Prepaid Topup
+Reference Code : 0VDEMOU2
+Date : 2026-12-08 07:30 PM NPT
+Subscriber No : 9841000002
+Amount : 200.00
+Channel : App
+Status : COMPLETE
+Payment Method : eSewa Wallet
+Paid By : 9801234567

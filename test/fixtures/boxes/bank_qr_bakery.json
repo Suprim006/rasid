@@ -1,0 +1,276 @@
+{
+ "comment": "SYNTHETIC - invented layout imitating a bank-app QR payment confirmation: label blocks first (title wedged in), value blocks second, wrapped and centred values; invented values on the ML Kit box geometry of the owner's screenshot",
+ "lines": [
+  {
+   "text": "X",
+   "l": 64,
+   "t": 226,
+   "r": 103,
+   "b": 266
+  },
+  {
+   "text": "11:29 G Ht",
+   "l": 106,
+   "t": 59,
+   "r": 471,
+   "b": 102
+  },
+  {
+   "text": "Dear Kamal, your payment of NPR 245.00 with",
+   "l": 172,
+   "t": 887,
+   "r": 1052,
+   "b": 924
+  },
+  {
+   "text": "charge 0.00 for ab12CDef34 from account",
+   "l": 200,
+   "t": 933,
+   "r": 1024,
+   "b": 970
+  },
+  {
+   "text": "O12###421 is successful.",
+   "l": 376,
+   "t": 983,
+   "r": 847,
+   "b": 1013
+  },
+  {
+   "text": "Reference Code",
+   "l": 169,
+   "t": 1174,
+   "r": 482,
+   "b": 1206
+  },
+  {
+   "text": "Date/Time",
+   "l": 169,
+   "t": 1309,
+   "r": 369,
+   "b": 1346
+  },
+  {
+   "text": "Channel",
+   "l": 168,
+   "t": 1445,
+   "r": 325,
+   "b": 1477
+  },
+  {
+   "text": "Payment Attribute",
+   "l": 169,
+   "t": 1633,
+   "r": 518,
+   "b": 1679
+  },
+  {
+   "text": "Transaction Success",
+   "l": 412,
+   "t": 819,
+   "r": 811,
+   "b": 849
+  },
+  {
+   "text": "Service Name",
+   "l": 168,
+   "t": 1830,
+   "r": 439,
+   "b": 1865
+  },
+  {
+   "text": "Amount (NPR)",
+   "l": 167,
+   "t": 1938,
+   "r": 442,
+   "b": 1976
+  },
+  {
+   "text": "Amount In Words",
+   "l": 167,
+   "t": 2075,
+   "r": 502,
+   "b": 2106
+  },
+  {
+   "text": "(NPR)",
+   "l": 170,
+   "t": 2135,
+   "r": 276,
+   "b": 2173
+  },
+  {
+   "text": "Initiator",
+   "l": 169,
+   "t": 2270,
+   "r": 314,
+   "b": 2302
+  },
+  {
+   "text": "Qr Merchant Name",
+   "l": 168,
+   "t": 2380,
+   "r": 538,
+   "b": 2413
+  },
+  {
+   "text": "Remarks",
+   "l": 169,
+   "t": 2488,
+   "r": 335,
+   "b": 2520
+  },
+  {
+   "text": "Status",
+   "l": 168,
+   "t": 2596,
+   "r": 290,
+   "b": 2629
+  },
+  {
+   "text": "123456789",
+   "l": 638,
+   "t": 1168,
+   "r": 894,
+   "b": 1203
+  },
+  {
+   "text": "12 Dec 2026,06:40",
+   "l": 637,
+   "t": 1274,
+   "r": 1042,
+   "b": 1316
+  },
+  {
+   "text": "PM",
+   "l": 638,
+   "t": 1333,
+   "r": 703,
+   "b": 1368
+  },
+  {
+   "text": "Online",
+   "l": 646,
+   "t": 1450,
+   "r": 738,
+   "b": 1473
+  },
+  {
+   "text": "11112222333344",
+   "l": 638,
+   "t": 1545,
+   "r": 1034,
+   "b": 1580
+  },
+  {
+   "text": "44/bakeryl",
+   "l": 637,
+   "t": 1603,
+   "r": 877,
+   "b": 1647
+  },
+  {
+   "text": "ab12CDef34/",
+   "l": 638,
+   "t": 1661,
+   "r": 989,
+   "b": 1702
+  },
+  {
+   "text": "Demo Bakery House",
+   "l": 637,
+   "t": 1720,
+   "r": 1021,
+   "b": 1755
+  },
+  {
+   "text": "Mobile convergent",
+   "l": 637,
+   "t": 1821,
+   "r": 1048,
+   "b": 1871
+  },
+  {
+   "text": "245.00",
+   "l": 637,
+   "t": 1935,
+   "r": 783,
+   "b": 1970
+  },
+  {
+   "text": "Two Hundred",
+   "l": 637,
+   "t": 2041,
+   "r": 929,
+   "b": 2076
+  },
+  {
+   "text": "Forty Five",
+   "l": 636,
+   "t": 2095,
+   "r": 944,
+   "b": 2147
+  },
+  {
+   "text": "Rupees Only",
+   "l": 637,
+   "t": 2156,
+   "r": 880,
+   "b": 2201
+  },
+  {
+   "text": "9801234567",
+   "l": 637,
+   "t": 2264,
+   "r": 928,
+   "b": 2299
+  },
+  {
+   "text": "Demo Bakery House",
+   "l": 637,
+   "t": 2373,
+   "r": 1021,
+   "b": 2408
+  },
+  {
+   "text": "bakery",
+   "l": 638,
+   "t": 2480,
+   "r": 785,
+   "b": 2525
+  },
+  {
+   "text": "SUCCESS",
+   "l": 637,
+   "t": 2590,
+   "r": 855,
+   "b": 2626
+  },
+  {
+   "text": "!80",
+   "l": 1047,
+   "t": 61,
+   "r": 1120,
+   "b": 97
+  }
+ ],
+ "expected_rows": [
+  "11:29 G Ht  !80",
+  "X",
+  "Transaction Success",
+  "Dear Kamal, your payment of NPR 245.00 with",
+  "charge 0.00 for ab12CDef34 from account",
+  "O12###421 is successful.",
+  "Reference Code  123456789",
+  "Date/Time  12 Dec 2026,06:40 PM",
+  "Channel  Online",
+  "Payment Attribute  11112222333344 44/bakeryl ab12CDef34/ Demo Bakery House",
+  "Service Name  Mobile convergent",
+  "Amount (NPR)  245.00",
+  "Amount In Words (NPR)  Two Hundred Forty Five Rupees Only",
+  "Initiator  9801234567",
+  "Qr Merchant Name  Demo Bakery House",
+  "Remarks  bakery",
+  "Status  SUCCESS"
+ ]
+}

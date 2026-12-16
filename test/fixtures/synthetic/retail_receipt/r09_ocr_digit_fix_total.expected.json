@@ -1,0 +1,13 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "auto_accepted",
+ "amount_paisa": 120500,
+ "local_date": "2026-12-10",
+ "direction": "out",
+ "category_key": "groceries",
+ "must_have_reasons": [
+  "ocr_digit_fix"
+ ],
+ "currency": "NPR"
+}

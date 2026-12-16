@@ -1,0 +1,14 @@
+{
+ "expect_status": "duplicate",
+ "duplicate_of": "w01_esewa_fonepay_merchant",
+ "duplicate_kind": "ref",
+ "amount_paisa": 100000,
+ "local_date": "2026-12-10",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMO1",
+ "counterparty_name": "Demo Cafe Pokhara",
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

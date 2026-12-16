@@ -1,0 +1,13 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 10000,
+ "local_date": "2026-07-31",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "QMDEMOA1B2C3D4E5F6",
+ "counterparty_name": "Hari Sample Magar",
+ "category_key": "uncategorised",
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 10 (Khalti to bank, amount and status on one row)
+CASH TRANSFERRED RECEIPT
+Khalti Digital Wallet to Demo Bank
+Reference Code KDEMO778899
+Date: 2026-01-14
+Transfer Time 10:17 AM
+Amount Rs 2000.0   Status Completed
+Bank Ref DB55667788
+Sender Name Kamal Demo Shrestha
+Source Mobile 9801234567
+Sender Khalti ID 9801234567
+Account Holder Name Binod Sample Landlord

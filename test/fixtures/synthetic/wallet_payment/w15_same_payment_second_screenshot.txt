@@ -1,0 +1,11 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (second screenshot of w01: same Reference Code, other row order)
+PAYMENT RECEIPT
+Fonepay Payment
+Status : COMPLETE
+Reference Code : 0VDEMO1
+Total Calculated Amount : 1000.00
+Merchant Name : Demo Cafe Pokhara
+Date : 2026-12-10 06:17 PM NPT
+Paid By : 9801234567
+Payment Method : eSewa Wallet

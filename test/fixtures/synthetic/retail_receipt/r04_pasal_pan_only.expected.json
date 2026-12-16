@@ -1,0 +1,15 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "amount_paisa": 20500,
+ "local_date": "2026-12-08",
+ "direction": "out",
+ "counterparty_name": "Sample Pasal Demo",
+ "category_key": "groceries",
+ "is_refund": false,
+ "must_have_reasons": [
+  "merchant_guessed"
+ ],
+ "currency": "NPR"
+}

@@ -1,0 +1,9 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (advance credit makes the paid total negative)
+नेपाल विद्युत प्राधिकरण
+NEA Online Payment
+Transcation Date: Sat Nov. 21 2026 10:00 AM
+Transcation ID: NEADEMO0002
+SC No: 009.15.082
+ADVANCE -125.0000
+Total Paid Amount: Rs -125.00

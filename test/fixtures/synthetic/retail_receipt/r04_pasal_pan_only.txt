@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (PAN-only local shop, no VAT line)
+Sample Pasal Demo
+Tokha-9, Kathmandu
+PAN : 400500600
+Bill No : 88
+Date : 2026-12-08 11:20 AM
+Biscuit  2 x 20.00  40.00
+Noodles  4 x 30.00  120.00
+Soap  45.00
+Total  205.00
+Cash  500.00
+Change  295.00

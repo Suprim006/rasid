@@ -1,0 +1,16 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (R1-03: a negated success word is a failed payment)
+Fonepay Payment
+PAYMENT RECEIPT
+Reference Code : 0VDEMO21
+Date : 2026-12-10 06:17 PM NPT
+Amount : 1000.00
+Channel : App
+Status : Not Successful
+Merchant Name : Demo Cafe Pokhara
+Initiator : 9801234567
+Description : Fonepay QR payment
+Remarks : lunch
+Payment Method : eSewa Wallet
+Paid By : 9801234567
+Total Calculated Amount : 1000.00

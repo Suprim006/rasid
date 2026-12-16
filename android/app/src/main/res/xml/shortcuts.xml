@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Share target: lets the published "add_to_rasid" sharing shortcut appear in the Direct Share row. -->
+    <share-target android:targetClass="np.rasid.app.MainActivity">
+        <data android:mimeType="image/*" />
+        <category android:name="np.rasid.app.category.BILL_IMAGE" />
+    </share-target>
+    <!-- Static launcher shortcut: long-press the icon > "Add bill". -->
+    <shortcut
+        android:shortcutId="add_bill"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_add"
+        android:shortcutShortLabel="@string/shortcut_add_short"
+        android:shortcutLongLabel="@string/shortcut_add_long">
+        <intent
+            android:action="np.rasid.app.ADD_BILL"
+            android:targetPackage="np.rasid.app"
+            android:targetClass="np.rasid.app.MainActivity" />
+    </shortcut>
+</shortcuts>

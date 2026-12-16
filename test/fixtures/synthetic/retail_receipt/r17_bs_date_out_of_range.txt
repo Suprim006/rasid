@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (BS year the converter does not trust)
+SALESBERRY
+PAN : 300400500
+TAX INVOICE
+Bill No : 5600
+Date : 2085/01/10
+Grand Total  500.00

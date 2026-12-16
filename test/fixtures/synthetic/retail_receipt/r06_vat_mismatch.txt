@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout
+BHAT-BHATENI SUPERMARKET
+Demo Outlet 2
+PAN : 100200300
+TAX INVOICE
+Bill No : 000500
+Date : 2026-12-06 10:15 AM
+Sugar 2kg  300.00
+Tea 500g  700.00
+Sub Total  1,000.00
+VAT 13%  100.00
+Grand Total  1,100.00

@@ -1,0 +1,15 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (10% service charge, VAT on subtotal + charge, research/01 section A)
+FOODMANDU KITCHEN DEMO
+Patan Dhoka, Lalitpur
+VAT No : 500600700
+TAX INVOICE
+Bill No : T-19
+Date : 09-Dec-2026, 08:05 PM
+Chicken Momo  2 x 250.00  500.00
+Veg Thukpa  300.00
+Lemon Tea  2 x 100.00  200.00
+Sub Total  1,000.00
+Service Charge 10%  100.00
+VAT 13%  143.00
+Grand Total  1,243.00

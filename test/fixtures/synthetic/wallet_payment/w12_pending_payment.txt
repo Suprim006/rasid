@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (pending screen; real wording unknown)
+TRANSFER RECEIPT
+Transaction Id QMDEMOPENDING01
+Transaction Date Sunday December 6, 2026 11:15 AM
+From Kamal Demo Shrestha(9801234567)
+To Hari Sample Magar(9812300045)
+Amount Rs 800.0
+Transaction Type Transfer
+Transaction State Pending

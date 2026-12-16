@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (shop refunds the owner by eSewa)
+Send Money
+PAYMENT RECEIPT
+Reference Code : 0VDEMO18
+Date : 2026-12-11 12:00 PM NPT
+Amount : 450.00
+Status : COMPLETE
+Receiver Name : Kamal Demo Shrestha
+Receiver Esewa Id : 9801234567
+Remarks : Refund for returned order
+Initiator Name : Demo Cafe Pokhara
+Paid By : 9855500001

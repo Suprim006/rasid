@@ -1,0 +1,13 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 15000,
+ "local_date": "2026-12-12",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "V5DEMOU03",
+ "counterparty_name": "Ncell",
+ "category_key": "phone_internet",
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR"
+}

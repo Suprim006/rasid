@@ -1,0 +1,194 @@
+[
+ {
+  "key": "groceries",
+  "name": "Groceries",
+  "kind": "expense",
+  "color_index": 0,
+  "icon": "shopping_basket",
+  "sort_order": 0
+ },
+ {
+  "key": "dining",
+  "name": "Dining & snacks",
+  "kind": "expense",
+  "color_index": 1,
+  "icon": "restaurant",
+  "sort_order": 1
+ },
+ {
+  "key": "transport",
+  "name": "Transport",
+  "kind": "expense",
+  "color_index": 2,
+  "icon": "directions_bus",
+  "sort_order": 2
+ },
+ {
+  "key": "fuel",
+  "name": "Fuel",
+  "kind": "expense",
+  "color_index": 3,
+  "icon": "local_gas_station",
+  "sort_order": 3
+ },
+ {
+  "key": "electricity",
+  "name": "Electricity",
+  "kind": "expense",
+  "color_index": 4,
+  "icon": "bolt",
+  "sort_order": 4
+ },
+ {
+  "key": "phone_internet",
+  "name": "Phone & internet",
+  "kind": "expense",
+  "color_index": 5,
+  "icon": "wifi",
+  "sort_order": 5
+ },
+ {
+  "key": "rent",
+  "name": "Rent",
+  "kind": "expense",
+  "color_index": 6,
+  "icon": "home",
+  "sort_order": 6
+ },
+ {
+  "key": "education",
+  "name": "Education",
+  "kind": "expense",
+  "color_index": 7,
+  "icon": "school",
+  "sort_order": 7
+ },
+ {
+  "key": "health",
+  "name": "Health & pharmacy",
+  "kind": "expense",
+  "color_index": 8,
+  "icon": "medical_services",
+  "sort_order": 8
+ },
+ {
+  "key": "shopping",
+  "name": "Shopping",
+  "kind": "expense",
+  "color_index": 9,
+  "icon": "shopping_bag",
+  "sort_order": 9
+ },
+ {
+  "key": "household",
+  "name": "Household & repairs",
+  "kind": "expense",
+  "color_index": 10,
+  "icon": "build",
+  "sort_order": 10
+ },
+ {
+  "key": "personal_care",
+  "name": "Personal care",
+  "kind": "expense",
+  "color_index": 0,
+  "icon": "spa",
+  "sort_order": 11
+ },
+ {
+  "key": "entertainment",
+  "name": "Entertainment & subscriptions",
+  "kind": "expense",
+  "color_index": 1,
+  "icon": "movie",
+  "sort_order": 12
+ },
+ {
+  "key": "gifts_festivals",
+  "name": "Festivals & gifts",
+  "kind": "expense",
+  "color_index": 2,
+  "icon": "card_giftcard",
+  "sort_order": 13
+ },
+ {
+  "key": "religious_donations",
+  "name": "Religious & donations",
+  "kind": "expense",
+  "color_index": 3,
+  "icon": "volunteer_activism",
+  "sort_order": 14
+ },
+ {
+  "key": "family_support",
+  "name": "Family support",
+  "kind": "expense",
+  "color_index": 4,
+  "icon": "family_restroom",
+  "sort_order": 15
+ },
+ {
+  "key": "fees_charges",
+  "name": "Fees & charges",
+  "kind": "expense",
+  "color_index": 5,
+  "icon": "receipt_long",
+  "sort_order": 16
+ },
+ {
+  "key": "insurance",
+  "name": "Insurance",
+  "kind": "expense",
+  "color_index": 6,
+  "icon": "shield",
+  "sort_order": 17
+ },
+ {
+  "key": "savings_investment",
+  "name": "Savings & investment",
+  "kind": "expense",
+  "color_index": 7,
+  "icon": "savings",
+  "sort_order": 18
+ },
+ {
+  "key": "other_expense",
+  "name": "Other expense",
+  "kind": "expense",
+  "color_index": 11,
+  "icon": "more_horiz",
+  "sort_order": 19
+ },
+ {
+  "key": "salary",
+  "name": "Salary",
+  "kind": "income",
+  "color_index": 9,
+  "icon": "payments",
+  "sort_order": 20
+ },
+ {
+  "key": "other_income",
+  "name": "Other income",
+  "kind": "income",
+  "color_index": 10,
+  "icon": "add_card",
+  "sort_order": 21
+ },
+ {
+  "key": "between_accounts",
+  "name": "Between my accounts",
+  "kind": "transfer",
+  "color_index": 8,
+  "icon": "swap_horiz",
+  "sort_order": 22
+ },
+ {
+  "key": "uncategorised",
+  "name": "Uncategorised",
+  "kind": "none",
+  "color_index": 11,
+  "icon": "help_outline",
+  "sort_order": 23
+ }
+]

@@ -1,0 +1,14 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 142000,
+ "local_date": "2026-12-01",
+ "direction": "out",
+ "counterparty_name": "Nepal Electricity Authority",
+ "category_key": "electricity",
+ "must_have_reasons": [
+  "bill_not_payment"
+ ],
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR"
+}

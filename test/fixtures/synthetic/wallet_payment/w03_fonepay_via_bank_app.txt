@@ -1,0 +1,16 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 2 (Fonepay QR receipt issued by a bank app)
+Payment Receipt
+Transaction Date 12-Aug-2026,07:10 PM
+Transaction ID V5DEMO11A
+Feature Name FONE PAY
+Product Name FonePay QR
+Transaction Account ##4421
+Merchant Name Demo Bakery Thamel
+Transaction Amount 2,000.00
+Total Amount 2,000.00
+Transaction Type Debit
+Channel Mobile
+Status Success
+Remarks
+Thank you for using Demo Smart Plus

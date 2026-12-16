@@ -1,0 +1,12 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 14 (NIC Asia receipt, no status line, masked sender name)
+Payment Receipt
+Reference Code 77123456
+Sender's Name ***** *** SHRESTHA
+Sender's Account 371###5954421
+Receiver's Name Hari Sample Magar
+Receiver's Account 371###0099812
+Date/Time 15 Mar 2026,05 53 PM
+Service Name INTERNAL FUND TRANSFER
+Amount (NPR) 100,000.00
+Thank you NIC ASIA BANK

@@ -1,0 +1,60 @@
+{
+ "comment": "SYNTHETIC - invented layout: label left, larger value right, as on a wallet receipt screen",
+ "lines": [
+  {
+   "text": "Amount",
+   "l": 20,
+   "t": 500,
+   "r": 120,
+   "b": 530
+  },
+  {
+   "text": "Rs 1,000.00",
+   "l": 200,
+   "t": 490,
+   "r": 380,
+   "b": 540
+  },
+  {
+   "text": "Status",
+   "l": 20,
+   "t": 560,
+   "r": 120,
+   "b": 585
+  },
+  {
+   "text": "COMPLETE",
+   "l": 220,
+   "t": 555,
+   "r": 380,
+   "b": 590
+  },
+  {
+   "text": "Reference Code",
+   "l": 20,
+   "t": 620,
+   "r": 200,
+   "b": 645
+  },
+  {
+   "text": "0VINV12",
+   "l": 250,
+   "t": 615,
+   "r": 380,
+   "b": 650
+  },
+  {
+   "text": "Payment Receipt",
+   "l": 20,
+   "t": 440,
+   "r": 300,
+   "b": 480
+  }
+ ],
+ "expected_rows": [
+  "Payment Receipt",
+  "Amount  Rs 1,000.00",
+  "Status  COMPLETE",
+  "Reference Code  0VINV12"
+ ]
+}

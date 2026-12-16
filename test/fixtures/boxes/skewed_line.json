@@ -1,0 +1,52 @@
+{
+ "comment": "SYNTHETIC - invented layout: photographed slightly rotated, amount column drifts down",
+ "lines": [
+  {
+   "text": "Sub Total",
+   "l": 20,
+   "t": 400,
+   "r": 160,
+   "b": 420
+  },
+  {
+   "text": "1,106.19",
+   "l": 300,
+   "t": 408,
+   "r": 380,
+   "b": 430
+  },
+  {
+   "text": "VAT 13%",
+   "l": 20,
+   "t": 440,
+   "r": 160,
+   "b": 460
+  },
+  {
+   "text": "143.81",
+   "l": 300,
+   "t": 449,
+   "r": 380,
+   "b": 471
+  },
+  {
+   "text": "Grand Total",
+   "l": 20,
+   "t": 480,
+   "r": 160,
+   "b": 500
+  },
+  {
+   "text": "1,250.00",
+   "l": 300,
+   "t": 489,
+   "r": 380,
+   "b": 511
+  }
+ ],
+ "expected_rows": [
+  "Sub Total  1,106.19",
+  "VAT 13%  143.81",
+  "Grand Total  1,250.00"
+ ]
+}

@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (total printed with a minus)
+BHAT-BHATENI SUPERMARKET
+PAN : 100200300
+TAX INVOICE
+Bill No : 000777
+Date : 2026-12-12 05:50 PM
+Grand Total  -250.00

@@ -1,0 +1,10 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (NEA bill with a due date and no payment line)
+नेपाल विद्युत प्राधिकरण
+NEA Electricity Bill
+SC No: 009.15.082
+Consumer ID: 15082001A
+Bill Of Mangsir/2083
+Bill Date: 2026-12-01
+Due Date: 2026-12-20
+Payable Amount: Rs 1,420.00

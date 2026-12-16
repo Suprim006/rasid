@@ -1,0 +1,16 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "duplicate_of": "r01_bhatbhateni_vat13",
+ "duplicate_kind": "near",
+ "amount_paisa": 113000,
+ "local_date": "2026-12-05",
+ "direction": "out",
+ "counterparty_name": "BHAT-BHATENI SUPERMARKET",
+ "category_key": "groceries",
+ "must_have_reasons": [
+  "possible_duplicate"
+ ],
+ "currency": "NPR"
+}

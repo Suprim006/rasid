@@ -1,0 +1,11 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "needs_review",
+ "local_date": "2026-12-04",
+ "direction": "out",
+ "must_have_reasons": [
+  "odd_grouping"
+ ],
+ "currency": "NPR"
+}

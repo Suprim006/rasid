@@ -1,0 +1,12 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 83665,
+ "local_date": "2026-11-20",
+ "direction": "out",
+ "txn_ref": "NEADEMO0001",
+ "counterparty_name": "Nepal Electricity Authority",
+ "category_key": "electricity",
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR"
+}

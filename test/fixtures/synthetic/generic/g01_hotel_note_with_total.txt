@@ -1,0 +1,6 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (unrecognised bill with a Total line)
+Hotel Demo Stay
+Room rent
+Total Rs 2,500.00
+Thank you

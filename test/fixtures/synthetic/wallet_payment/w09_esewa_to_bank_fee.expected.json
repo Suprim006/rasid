@@ -1,0 +1,16 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 101000,
+ "local_date": "2026-12-03",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMO9",
+ "counterparty_name": "Ram Sample Thapa",
+ "category_key": "uncategorised",
+ "must_have_reasons": [
+  "fee_included"
+ ],
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

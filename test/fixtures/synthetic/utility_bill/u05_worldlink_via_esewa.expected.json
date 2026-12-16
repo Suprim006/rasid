@@ -1,0 +1,13 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 339000,
+ "local_date": "2026-12-02",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "0VDEMOU5",
+ "counterparty_name": "WorldLink",
+ "category_key": "phone_internet",
+ "parser_id": "utility",
+ "source_type": "utility_bill",
+ "currency": "NPR"
+}

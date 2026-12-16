@@ -1,0 +1,8 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (no grouping at all)
+BIG MART DEMO STORE
+PAN : 200300400
+TAX INVOICE
+Bill No : BM-2202
+Date : 2026-12-03 11:00 AM
+Grand Total  150000

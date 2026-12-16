@@ -1,0 +1,16 @@
+.dart_tool/
+build/
+.gradle/
+*.jks
+keystore.properties
+local.properties
+/private/
+/data/
+*.db
+.flutter-plugins*
+.env
+coverage/
+*.apk
+!build/**
+.idea/
+*.iml

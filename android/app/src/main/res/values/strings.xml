@@ -1,0 +1,6 @@
+<resources>
+  <string name="shortcut_add_short">Add bill</string>
+  <string name="shortcut_add_long">Add a bill to Rasid</string>
+  <string name="share_shortcut_short">Add to Rasid</string>
+  <string name="share_shortcut_long">Add bill to Rasid</string>
+</resources>

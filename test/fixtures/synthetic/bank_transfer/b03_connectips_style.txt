@@ -1,0 +1,15 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 16 (connectIPS transaction summary, two account blocks)
+Payment Transaction Details
+Transaction Id: 123456789
+Debit Status: SUCCESS Credit Status SUCCESS
+Transaction Amount: NPR 40,000.00 Charge Amount: NPR 9.04 (Incl. of VAT)
+Transaction Date: 08-May-2026 03:15 PM
+Reference Id: ACCOUNTFT:DEMO
+Particulars: rent
+Bank Name: 1801-Demo Bank Limited
+Account No.: 0123###4421
+Account Name.: Kamal Demo Shrestha
+Bank Name: 2002-Sample Bank Limited
+Account No.: 9876###0044
+Account Name.: Binod Sample Landlord

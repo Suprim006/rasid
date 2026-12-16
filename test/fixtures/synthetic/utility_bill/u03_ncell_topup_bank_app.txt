@@ -1,0 +1,13 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 18 (Ncell top-up issued by a bank app)
+Payment Receipt
+Transaction Date 12-Dec-2026,09:05 AM
+Transaction ID V5DEMOU03
+Feature Name Topup Payment
+Product Name NCELL
+Mobile Number 9812345000
+Transaction Account ##4421
+Transaction Amount 150.00
+Total Amount 150.00
+Transaction Type Debit
+Status Success

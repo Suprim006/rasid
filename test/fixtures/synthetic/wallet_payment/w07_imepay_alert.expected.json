@@ -1,0 +1,13 @@
+{
+ "expect_status": "auto_accepted",
+ "amount_paisa": 605000,
+ "local_date": "2026-04-19",
+ "direction": "out",
+ "payment_status": "success",
+ "txn_ref": "202604191927286747",
+ "counterparty_name": "Binod",
+ "category_key": "uncategorised",
+ "parser_id": "wallet",
+ "source_type": "wallet_payment",
+ "currency": "NPR"
+}

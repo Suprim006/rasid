@@ -1,0 +1,13 @@
+{
+ "expect_status": "needs_review",
+ "amount_paisa": 250000,
+ "local_date": "2026-12-13",
+ "direction": "out",
+ "must_have_reasons": [
+  "generic_parser",
+  "date_from_import"
+ ],
+ "parser_id": "generic",
+ "source_type": "generic",
+ "currency": "NPR"
+}

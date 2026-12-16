@@ -1,0 +1,14 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: imitates research/01 row 3 (bank app fund transfer with a charge)
+Fund Transfer
+Transaction Date 27-Jul-2026,08:05 AM
+Transaction ID V5DEMOBK02
+Feature Name Fonepay IBFT Via Account Number
+Transaction Account ##4421
+Beneficary Bank Name DEMO BANK LTD
+Beneficary Name Ram Sample Thapa
+Beneficiary Account ##9580
+Transaction Amount 10,000.00
+Charge 00.00
+Transaction Type Debit
+Status Success

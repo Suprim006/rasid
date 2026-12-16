@@ -1,0 +1,12 @@
+{
+ "parser_id": "retail",
+ "source_type": "retail_receipt",
+ "expect_status": "auto_accepted",
+ "amount_paisa": 124300,
+ "local_date": "2026-12-09",
+ "direction": "out",
+ "counterparty_name": "FOODMANDU KITCHEN DEMO",
+ "category_key": "dining",
+ "is_refund": false,
+ "currency": "NPR"
+}

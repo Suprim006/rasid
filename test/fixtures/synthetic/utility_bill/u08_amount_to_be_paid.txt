@@ -1,0 +1,12 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (R2-06: an unpaid invoice that says "Amount to be paid")
+WorldLink Communications Ltd. DEMO COPY
+TAX INVOICE
+Invoice No.: 647192
+Date: 02-DEC-26 07:56:59
+Username: demo_user02
+Internet 100Mbps/1mth  4,500.00
+Total 4,500.00
+VAT 13%  585.00
+Amount to be paid 5,085.00
+In Words : Five Thousand Eighty-five Only

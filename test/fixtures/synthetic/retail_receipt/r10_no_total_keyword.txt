@@ -1,0 +1,9 @@
+# SYNTHETIC - pipeline check, not real data
+# layout: invented layout (item amounts only, no total line)
+Sample Pasal Demo
+PAN : 400500600
+Date : 2026-12-09 09:00 AM
+Biscuit  40.00
+Noodles  120.00
+Soap  300.00
+Cash  500.00
